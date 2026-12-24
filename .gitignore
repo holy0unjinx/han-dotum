@@ -1,0 +1,6 @@
+# Only finished Han Dotum release files belong in the repository.
+/*
+!/.gitignore
+!/public/
+!/HanDotum-OFL.txt
+!/README.md
